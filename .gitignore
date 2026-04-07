@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+
+frontend-web/.next/
+frontend-web/certificates/
+backend-api/cert/
+infrastructure/keycloack/.env
+
+*.log
